@@ -11,10 +11,21 @@
 </head>
 <body>
   <iframe
+    id="inviteFrame"
     src="https://vivahaluxe.vercel.app/invite/shirin-sharbana-and-muhammad-shiyas-turkintavida-4196"
     title="Wedding Invitation"
     allow="autoplay; fullscreen; clipboard-write"
     allowfullscreen
   ></iframe>
+
+  <script>
+    (function () {
+      var baseUrl = "https://vivahaluxe.vercel.app/invite/shirin-sharbana-and-muhammad-shiyas-turkintavida-4196";
+      var params = window.location.search || "";
+      if (params) {
+        document.getElementById("inviteFrame").src = baseUrl + params;
+      }
+    })();
+  </script>
 </body>
 </html>
